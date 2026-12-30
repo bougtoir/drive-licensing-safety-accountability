@@ -1,0 +1,23 @@
+{
+  "source_url": "https://www.npa.go.jp/hakusyo/r08/honbun/csv/cc5z00270.csv",
+  "local_path": "data/raw/npa_licenses/wp2026_table5_27_cc5z00270.csv",
+  "sha256": "9992fcefe6d826120d600fff9c3078388cf20f86b2c27b870da955c3a9411a93",
+  "table_title_ja": "統計５-27　更新時の認知機能検査及び臨時認知機能検査の実施状況（令和７年）",
+  "status": "VERIFIED_PROGRAMMATIC_EXTRACTION",
+  "extracted": {
+    "renewal_cognitive_test": {
+      "label_ja": "更新時の認知機能検査(注)",
+      "no_dementia_risk_persons": 2745520,
+      "dementia_risk_flagged_persons": 63922,
+      "total_persons": 2809442,
+      "flagged_pct": 2.2753
+    },
+    "temporary_cognitive_test": {
+      "label_ja": "臨時認知機能検査",
+      "no_dementia_risk_persons": 173739,
+      "dementia_risk_flagged_persons": 4231,
+      "total_persons": 177970,
+      "flagged_pct": 2.3774
+    }
+  }
+}

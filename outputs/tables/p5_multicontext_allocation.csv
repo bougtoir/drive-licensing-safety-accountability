@@ -1,0 +1,13 @@
+overlay,description,t_low_region,t_high_region,R_actual_low,R_actual_high,R_actual_cross_traveler,tau_common,meets_common_safety_floor,national_intervention_cost,scenario
+R0,No supplemental regional training,0.0,0.0,2.5,4.25,4.25,3.5,False,0.0,Amenable_Snow_Baseline
+R1,Uniform national supplemental training (both regions),0.771,0.771,2.3333,3.5,3.5,3.5,True,0.5511754821104559,Amenable_Snow_Baseline
+R2,Context-specific scope module (high-hazard + opting-in travelers),0.0,0.771,2.5,3.5,3.5,3.5,True,0.26157138513041506,Amenable_Snow_Baseline
+R3,Modeled infrastructure mitigation (b reduction) + targeted training,0.0,0.0,2.5,3.35,3.35,3.5,True,0.42000000000000004,Amenable_Snow_Baseline
+R0,No supplemental regional training,0.0,0.0,2.5,4.25,4.25,3.5,False,0.0,Irreducible_Ice_Hazard
+R1,Uniform national supplemental training (both regions),3.0,3.0,2.3998,3.7993,3.7993,3.5,False,2.0,Irreducible_Ice_Hazard
+R2,Context-specific scope module (high-hazard + opting-in travelers),0.0,3.0,2.5,3.7993,3.7993,3.5,False,0.8179200000000002,Irreducible_Ice_Hazard
+R3,Modeled infrastructure mitigation (b reduction) + targeted training,0.0,0.0,2.5,3.26,3.26,3.5,True,0.42000000000000004,Irreducible_Ice_Hazard
+R0,No supplemental regional training,0.0,0.0,4.25,4.25,4.25,3.5,False,0.0,Homogeneous_Exposure_Null
+R1,Uniform national supplemental training (both regions),0.771,0.771,3.5,3.5,3.5,3.5,True,0.5511754821104559,Homogeneous_Exposure_Null
+R2,Context-specific scope module (high-hazard + opting-in travelers),0.771,0.771,3.5,3.5,3.5,3.5,True,0.6811754821104559,Homogeneous_Exposure_Null
+R3,Modeled infrastructure mitigation (b reduction) + targeted training,0.771,0.0,3.5,3.35,2.6,3.5,True,0.8968228374773191,Homogeneous_Exposure_Null

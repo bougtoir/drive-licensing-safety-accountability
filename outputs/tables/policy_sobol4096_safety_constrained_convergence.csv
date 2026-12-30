@@ -1,0 +1,8 @@
+tau_phys_crashes_per_1k,mobility_constraint,no_feas_pct_256,no_feas_pct_1024,no_feas_pct_4096,top_cell_256,top_cell_1024,top_cell_4096,top_share_feas_256,top_share_feas_1024,top_share_feas_4096,M4_A3_feas_pct_256,M4_A3_feas_pct_1024,M4_A3_feas_pct_4096
+1.8,Unconstrained,74.22,73.93,73.88,M1+A1,M1+A1,M1+A1,60.61,60.67,59.07,0.0,0.0,0.0
+2.2,Unconstrained,22.66,22.75,22.73,M4+A1,M4+A1,M4+A1,86.87,86.6,85.72,0.0,0.0,0.0
+2.5,MaxMob_2.0,98.44,98.73,98.66,M2+A1,M4+A3,M4+A3,50.0,38.46,34.55,25.0,38.46,34.55
+2.75,Unconstrained,0.0,0.0,0.0,M2+A0,M2+A0,M2+A0,45.31,45.7,45.97,0.78,2.15,2.34
+2.75,MaxMob_2.0,64.06,65.33,65.26,M2+A0,M2+A0,M2+A0,64.13,65.07,63.32,6.52,6.76,6.75
+3.0,MaxMob_2.0,26.95,27.15,27.47,M2+A0,M2+A0,M2+A0,43.32,45.17,44.8,4.81,2.68,2.73
+3.3,Unconstrained,0.0,0.0,0.0,M2+A0,M2+A0,M2+A0,48.44,47.56,47.39,0.0,0.0,0.02

@@ -1,0 +1,289 @@
+pref_code,pref_en,cohort,school_name,n_grad,k_acc,printed_rate_pct,source_file
+13,Tokyo,R5_grad_R6_rep,尾　　　久,1019,3,0.29,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,池　　　上,2255,5,0.22,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,今　　　井,1340,1,0.07,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,江　戸　川,1587,1,0.06,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,ト　ヨ　タ,2808,7,0.25,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,豊　　　島,1090,2,0.18,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,東　　　急,2340,5,0.21,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,秋　　　津,2397,7,0.29,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,むさし小金井,1080,1,0.09,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,調　　　布,2586,5,0.19,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,日　の　丸,2535,5,0.2,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,和　　　泉,854,3,0.35,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,小　金　井,3001,4,0.13,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,平　和　橋,946,1,0.11,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,金　　　町,1473,3,0.2,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,蒲　　　田,465,0,0.0,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,王　　　子,1066,2,0.19,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,飛 鳥 日 野,1395,3,0.22,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,田　　　無,242,1,0.41,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,府　　　中,184,0,0.0,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,武　蔵　境,5809,9,0.15,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,新　東　京,2159,4,0.19,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,大　　　泉,733,5,0.68,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,拝　　　島,1165,2,0.17,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,世　田　谷,913,1,0.11,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,京　　　成,1058,2,0.19,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,二 子 玉 川,6125,13,0.21,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,東京センチュリー,3,0,0.0,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,石　神　井,3914,8,0.2,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,八王子中央,1769,6,0.34,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,葛　西　橋,2329,5,0.21,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,成　　　城,2727,0,0.0,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,伊 豆 大 島,176,1,0.57,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,足　　　立,2009,4,0.2,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,竹　の　塚,3185,7,0.22,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,北　足　立,268,1,0.37,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,東 久 留 米,967,1,0.1,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,新　小　岩,814,1,0.12,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,北 豊 島 園,2563,7,0.27,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,町　　　田,1384,0,0.0,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,多　　　摩,2160,3,0.14,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,西　多　摩,1199,5,0.42,13_tokyo_7c232cd18d.csv
+13,Tokyo,R5_grad_R6_rep,スマート東京多摩,64,0,0.0,13_tokyo_7c232cd18d.csv
+13,Tokyo,R6_grad_R7_rep,尾久,1117,1,0.09,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,池上,2303,4,0.17,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,今井,1232,1,0.08,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,江戸川,1505,2,0.13,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,トヨタ,2271,9,0.4,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,豊島,1022,2,0.2,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,東急,2479,4,0.16,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,コヤマ秋津,2178,7,0.32,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,むさし小金井,963,2,0.21,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,調布,2311,5,0.22,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,日の丸,2231,5,0.22,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,和泉,807,4,0.5,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,小金井,2880,6,0.21,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,平和橋,695,1,0.14,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,金町,1354,3,0.22,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,蒲田,433,0,0.0,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,王子,959,1,0.1,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,飛鳥日野,1355,4,0.3,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,田無,204,0,0.0,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,府中,162,0,0.0,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,武蔵境,5733,10,0.17,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,新東京,2086,9,0.43,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,大泉,628,2,0.32,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,拝島,984,0,0.0,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,世田谷,893,1,0.11,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,京成,952,4,0.42,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,二子玉川,5814,7,0.12,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,スマート東京立川,4,0,0.0,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,コヤマ石神井,3519,7,0.2,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,八王子中央,1568,7,0.45,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,葛西橋,2200,6,0.27,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,成城,2391,4,0.17,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,伊豆大島,233,0,0.0,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,足立,1703,2,0.12,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,竹の塚,3128,8,0.26,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,北足立,217,0,0.0,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,東久留米,856,2,0.23,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,新小岩,701,0,0.0,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,北豊島園,2586,6,0.23,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,町田,1263,4,0.32,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,マジオ,1895,8,0.42,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,西多摩,1196,3,0.25,13_tokyo_6beeeba6e9.html
+13,Tokyo,R6_grad_R7_rep,スマート東京多摩,54,0,0.0,13_tokyo_6beeeba6e9.html
+27,Osaka,R6_grad_R7_rep,茨木ドライビングスクール,1602,3,0.19,27_osaka_9d7701028e.html
+27,Osaka,R6_grad_R7_rep,高槻自動車教習所,2110,4,0.19,27_osaka_9d7701028e.html
+27,Osaka,R6_grad_R7_rep,豊中自動車教習所,2861,7,0.24,27_osaka_9d7701028e.html
+27,Osaka,R6_grad_R7_rep,阪急ドライビングスクール服部緑地,2184,7,0.32,27_osaka_9d7701028e.html
+27,Osaka,R6_grad_R7_rep,箕面自動車教習所,1853,3,0.16,27_osaka_9d7701028e.html
+27,Osaka,R6_grad_R7_rep,芦原自動車教習所,1661,5,0.3,27_osaka_9d7701028e.html
+27,Osaka,R6_grad_R7_rep,大阪都島自動車学校,2125,6,0.28,27_osaka_9d7701028e.html
+27,Osaka,R6_grad_R7_rep,大阪みなとドライビングスクール,1652,5,0.3,27_osaka_9d7701028e.html
+27,Osaka,R6_grad_R7_rep,住の江ドライビングスクール,1242,4,0.32,27_osaka_9d7701028e.html
+27,Osaka,R6_grad_R7_rep,関目自動車学校,2061,5,0.24,27_osaka_9d7701028e.html
+27,Osaka,R6_grad_R7_rep,平野ドライビングスクール,1313,7,0.53,27_osaka_9d7701028e.html
+27,Osaka,R6_grad_R7_rep,大阪香里自動車教習所,1389,4,0.29,27_osaka_9d7701028e.html
+27,Osaka,R6_grad_R7_rep,門真自動車教習所,879,8,0.91,27_osaka_9d7701028e.html
+27,Osaka,R6_grad_R7_rep,近畿自動車教習所,982,2,0.2,27_osaka_9d7701028e.html
+27,Osaka,R6_grad_R7_rep,近鉄自動車学校,1449,6,0.41,27_osaka_9d7701028e.html
+27,Osaka,R6_grad_R7_rep,富田林モータースクール,1404,8,0.57,27_osaka_9d7701028e.html
+27,Osaka,R6_grad_R7_rep,ネヤガワドライビングスクール,1693,5,0.3,27_osaka_9d7701028e.html
+27,Osaka,R6_grad_R7_rep,阪奈自動車教習所,1447,4,0.28,27_osaka_9d7701028e.html
+27,Osaka,R6_grad_R7_rep,枚方自動車教習所,2514,5,0.2,27_osaka_9d7701028e.html
+27,Osaka,R6_grad_R7_rep,守口自動車教習所,492,2,0.41,27_osaka_9d7701028e.html
+27,Osaka,R6_grad_R7_rep,八戸ノ里ドライビングスクール,3963,16,0.4,27_osaka_9d7701028e.html
+27,Osaka,R6_grad_R7_rep,八尾自動車教習所,1422,7,0.49,27_osaka_9d7701028e.html
+27,Osaka,R6_grad_R7_rep,八尾柏原ドライビングスクール,913,4,0.44,27_osaka_9d7701028e.html
+27,Osaka,R6_grad_R7_rep,泉佐野自動車教習所,794,4,0.5,27_osaka_9d7701028e.html
+27,Osaka,R6_grad_R7_rep,大阪サヤマ自動車学院,697,1,0.14,27_osaka_9d7701028e.html
+27,Osaka,R6_grad_R7_rep,関西自動車学院,982,6,0.61,27_osaka_9d7701028e.html
+27,Osaka,R6_grad_R7_rep,岸和田自動車教習所,1869,4,0.21,27_osaka_9d7701028e.html
+27,Osaka,R6_grad_R7_rep,光明池自動車教習所,879,4,0.46,27_osaka_9d7701028e.html
+27,Osaka,R6_grad_R7_rep,堺自動車教習所,1596,4,0.25,27_osaka_9d7701028e.html
+27,Osaka,R6_grad_R7_rep,泉南自動車教習所,2214,11,0.5,27_osaka_9d7701028e.html
+27,Osaka,R6_grad_R7_rep,泉北自動車教習所,964,4,0.41,27_osaka_9d7701028e.html
+27,Osaka,R6_grad_R7_rep,高石自動車スクール,1508,8,0.53,27_osaka_9d7701028e.html
+27,Osaka,R6_grad_R7_rep,阪和鳳自動車学校,1610,4,0.25,27_osaka_9d7701028e.html
+40,Fukuoka,R4_grad,南福岡自動車学校,2394,16,0.67,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,南福岡自動車学校,2189,17,0.78,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,南福岡自動車学校,2225,11,0.49,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R4_grad,西鉄自動車学校,720,7,0.97,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,西鉄自動車学校,643,0,0.0,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,西鉄自動車学校,568,4,0.7,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R4_grad,姪浜ドライビングスクール,2550,15,0.59,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,姪浜ドライビングスクール,2440,6,0.25,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,姪浜ドライビングスクール,2681,9,0.34,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R4_grad,マイマイスクール笹丘,3541,15,0.42,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,マイマイスクール笹丘,3295,17,0.52,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,マイマイスクール笹丘,3232,13,0.4,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R4_grad,筑紫野自動車学校,852,12,1.41,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,筑紫野自動車学校,834,5,0.6,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,筑紫野自動車学校,859,9,1.05,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R4_grad,東福岡自動車学校,932,6,0.64,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,東福岡自動車学校,772,4,0.52,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,東福岡自動車学校,832,3,0.36,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R4_grad,古賀自動車学校,613,4,0.65,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,古賀自動車学校,608,1,0.16,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,古賀自動車学校,561,5,0.89,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R4_grad,福岡市自動車学校,770,5,0.65,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,福岡市自動車学校,665,6,0.9,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,福岡市自動車学校,718,1,0.14,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R4_grad,アイルモータースクール博多の森,1662,9,0.54,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,アイルモータースクール博多の森,1586,12,0.76,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,アイルモータースクール博多の森,1689,19,1.12,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R4_grad,宗像自動車学校,370,2,0.54,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,宗像自動車学校,246,1,0.41,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,宗像自動車学校,267,3,1.12,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R4_grad,レインボーモータースクール福岡,1145,5,0.44,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,レインボーモータースクール福岡,1056,11,1.04,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,レインボーモータースクール福岡,1126,4,0.36,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R4_grad,モータースクールいとうづの森,495,8,1.62,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,モータースクールいとうづの森,488,5,1.02,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,モータースクールいとうづの森,421,3,0.71,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R4_grad,城野自動車学校,972,12,1.23,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,城野自動車学校,938,14,1.49,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,城野自動車学校,832,15,1.8,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R4_grad,八幡自動車学校,587,10,1.7,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,八幡自動車学校,554,7,1.26,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,八幡自動車学校,464,7,1.51,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R4_grad,苅田自動車学校,846,10,1.18,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,苅田自動車学校,765,10,1.31,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,苅田自動車学校,735,8,1.09,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R4_grad,アイルモータースクール門司,1487,14,0.94,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,アイルモータースクール門司,1491,13,0.87,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,アイルモータースクール門司,1400,18,1.29,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R4_grad,黒崎ドライビングスクール,707,15,2.12,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,黒崎ドライビングスクール,674,9,1.34,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,黒崎ドライビングスクール,609,6,0.99,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R4_grad,アイルモータースクール豊前,548,7,1.28,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,アイルモータースクール豊前,534,9,1.69,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,アイルモータースクール豊前,528,12,2.27,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R4_grad,小倉自動車学校,607,3,0.49,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,小倉自動車学校,558,6,1.08,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,小倉自動車学校,606,3,0.5,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R4_grad,北方自動車学校,754,2,0.27,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,北方自動車学校,711,9,1.27,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,北方自動車学校,619,4,0.65,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R4_grad,ドライビングスクール折尾,1289,10,0.78,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,ドライビングスクール折尾,1225,16,1.31,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,ドライビングスクール折尾,1321,11,0.83,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R4_grad,おんが自動車学校,1806,21,1.16,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,おんが自動車学校,1875,22,1.17,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,おんが自動車学校,1904,12,0.63,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R4_grad,西港自動車学校,1054,12,1.14,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,西港自動車学校,959,9,0.94,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,西港自動車学校,898,7,0.78,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R4_grad,飯塚自動車学校,1057,20,1.89,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,飯塚自動車学校,1062,8,0.75,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,飯塚自動車学校,1068,17,1.59,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R4_grad,田川自動車学校,624,14,2.24,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,田川自動車学校,557,14,2.51,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,田川自動車学校,569,8,1.41,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R4_grad,直方自動車学校,1046,22,2.1,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,直方自動車学校,1044,14,1.34,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,直方自動車学校,968,17,1.76,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R4_grad,久留米自動車学校,912,14,1.54,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,久留米自動車学校,760,3,0.39,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,久留米自動車学校,787,9,1.14,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R4_grad,うきは市立自動車学校,362,6,1.66,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,うきは市立自動車学校,324,2,0.62,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,うきは市立自動車学校,302,2,0.66,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R4_grad,筑後自動車学校,829,8,0.97,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,筑後自動車学校,726,9,1.24,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,筑後自動車学校,667,6,0.9,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R4_grad,大牟田中央自動車学校,644,13,2.02,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,大牟田中央自動車学校,618,8,1.29,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,大牟田中央自動車学校,544,5,0.92,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R4_grad,小郡自動車学校,505,3,0.59,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,小郡自動車学校,424,3,0.71,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,小郡自動車学校,411,4,0.97,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R4_grad,瀬高自動車学校,419,3,0.72,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,瀬高自動車学校,422,5,1.18,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,瀬高自動車学校,426,3,0.7,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R4_grad,久留米第一自動車学校,546,4,0.73,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,久留米第一自動車学校,464,4,0.86,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,久留米第一自動車学校,379,5,1.32,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R4_grad,柳川自動車学校,481,5,1.04,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,柳川自動車学校,408,2,0.49,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,柳川自動車学校,366,1,0.27,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R4_grad,大善寺自動車学校,555,6,1.08,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,大善寺自動車学校,564,9,1.6,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,大善寺自動車学校,613,4,0.65,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R4_grad,八女中央自動車学校,474,4,0.84,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,八女中央自動車学校,496,7,1.41,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,八女中央自動車学校,471,3,0.64,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R4_grad,マイマイスクール花畑,581,9,1.55,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,マイマイスクール花畑,465,2,0.43,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,マイマイスクール花畑,452,4,0.88,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R4_grad,福岡県自動車学校,407,3,0.74,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R5_grad,福岡県自動車学校,361,0,0.0,40_fukuoka_a8bef3f6b0.pdf
+40,Fukuoka,R6_grad,福岡県自動車学校,276,0,0.0,40_fukuoka_a8bef3f6b0.pdf
+12,Chiba,R6_grad,千葉県自動車練習所,385,2,0.52,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,京成ドライビングスクール成田,505,0,0.0,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,SBSドライビングスクール稲毛,800,4,0.5,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,SBSドライビングスクール姉崎,320,1,0.31,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,鷹ノ台ドライビングスクール,1167,1,0.09,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,五井自動車教習所,1442,12,0.83,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,千葉第一自動車教習所,382,2,0.52,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,八街自動車教習所,399,4,1.0,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,千葉中央自動車学校,455,2,0.44,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,稲毛自動車教習所,2007,3,0.15,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,ソフィアドライビングスクール四街道,473,1,0.21,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,姉崎中央自動車学校,219,1,0.46,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,佐倉自動車学校,819,3,0.37,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,北総自動車学校,722,4,0.55,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,印西中央自動車学校,480,1,0.21,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,辰巳自動車学校,537,2,0.37,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,イースタンドライビングスクール,519,1,0.19,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,我孫子自動車教習所,1021,3,0.29,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,ソフィアドライビングスクール船橋,388,0,0.0,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,柏自動車教習所,1079,1,0.09,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,野田自動車教習所,675,4,0.59,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,松戸自動車教習所,1065,4,0.38,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,市川自動車教習所,1495,3,0.2,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,国府台自動車学校,1056,4,0.38,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,船橋第一自動車教習所,515,0,0.0,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,津田沼自動車教習所,1724,1,0.06,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,船橋中央自動車学校,1240,3,0.24,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,松戸東自動車学校,499,1,0.2,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,流山自動車学校,1360,3,0.22,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,柏南自動車教習所,588,1,0.17,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,やちよ中央自動車学校,1421,4,0.28,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,松戸中央自動車学校,1112,3,0.27,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,鎌ヶ谷自動車学校,1163,5,0.43,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,市川中央自動車教習所,1630,1,0.06,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,東洋モータースクール,659,1,0.15,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,松尾自動車教習所,228,1,0.44,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,東洋自動車教習所,268,3,1.12,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,佐原自動車教習所,277,3,1.08,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,八日市場自動車教習所,166,0,0.0,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,銚子大洋自動車教習所,507,3,0.59,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,小見川自動車教習所,236,0,0.0,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,九十九里自動車教習所,415,3,0.72,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,海上中央自動車教習所,635,4,0.63,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,千倉自動車教習所,282,1,0.35,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,館山自動車学校,175,0,0.0,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,木更津自動車学校,484,1,0.21,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,大多喜町自動車学校,249,3,1.2,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,大佐和自動車教習所,3659,8,0.22,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,茂原自動車教習所,637,1,0.16,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,鴨川自動車教習所,321,1,0.31,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,袖ケ浦自動車教習所,319,0,0.0,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,大原自動車教習所,186,0,0.0,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,上総自動車教習所,1190,6,0.5,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,茂原第一自動車教習所,250,5,2.0,12_chiba_1f9450b97a.pdf
+12,Chiba,R6_grad,君津モータースクール,1040,4,0.38,12_chiba_1f9450b97a.pdf

@@ -1,0 +1,29 @@
+============================= test session starts ==============================
+platform linux -- Python 3.10.12, pytest-9.2.0, pluggy-1.7.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /tmp/drive_public_stage_clean_test
+plugins: anyio-4.16.0, platformdirs-4.12.4
+collecting ... collected 22 items / 2 deselected / 20 selected
+
+tests/test_gate1_all.py::test_r1_infeasible_segments_returns_infeasible_not_zero PASSED [  5%]
+tests/test_gate1_all.py::test_r1_feasible_n_segments_and_union_bound PASSED [ 10%]
+tests/test_gate1_all.py::test_r2_joint_coverage_3tail_and_noncircular_ref_guard PASSED [ 15%]
+tests/test_gate1_all.py::test_r2_paired_superiority_and_noninferiority PASSED [ 20%]
+tests/test_gate1_all.py::test_r3_binary_zero_trials_unknown_and_validation PASSED [ 25%]
+tests/test_gate1_all.py::test_r3_bounded_mean_ucb_bonferroni_allocation PASSED [ 30%]
+tests/test_gate1_all.py::test_r4_1d_squared_penalty_shortfall_vs_linear_kink PASSED [ 35%]
+tests/test_gate1_all.py::test_g1_1_2d_exact_bvn_matches_split_quadrature_and_conserves_probability PASSED [ 40%]
+tests/test_gate1_all.py::test_r4_2d_accountability_genuine_interior_and_overscreening PASSED [ 45%]
+tests/test_gate1_all.py::test_r5_latent_partial_id_and_empty_denominator PASSED [ 50%]
+tests/test_gate1_all.py::test_r6_r7_npa_2019_2025_reconciliation_and_table5_27 PASSED [ 55%]
+tests/test_gate1_all.py::test_r8_47pref_census_https_and_cohort_counts PASSED [ 60%]
+tests/test_gate1_all.py::test_r9_structural_engine_2d_linked_safety_floor_and_nested_sobol PASSED [ 65%]
+tests/test_gate1_all.py::test_gate1_2_proposition5_counterexamples_and_boundaries PASSED [ 70%]
+tests/test_gate1_all.py::test_gate1c_r157_matched_wet_and_commonroad_lanelet PASSED [ 75%]
+tests/test_gate1_all.py::test_gate2_1_2d_objective_k_exam_hard_floor_and_ref_indeterminate PASSED [ 80%]
+tests/test_gate1_all.py::test_gate2_1_sobol4096_constrained_and_yearwise_peak_conservation PASSED [ 85%]
+tests/test_gate1_all.py::test_gate2_2_frozen_repro_fail_closed_and_reacquire PASSED [ 90%]
+tests/test_gate1_all.py::test_gate2_3_reacquire_edge_cases_and_invalid_mode PASSED [ 95%]
+tests/test_gate1_all.py::test_gate2_3_reacquire_all_three_acquisition_only_preserves_locked_outputs PASSED [100%]
+
+======================= 20 passed, 2 deselected in 3.11s =======================

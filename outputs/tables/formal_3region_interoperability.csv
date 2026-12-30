@@ -1,0 +1,5 @@
+protocol,journey_allowed,journey_risk_indep,journey_risk_union_upper,pass_indep,pass_unknown_dep,mobility_friction_cost,interpretation
+Origin_Fragmentation_NoRecog,False,0.01789,0.018,False,False,85.0,Origin-based barrier blocks cross-region travel (high mobility harm)
+Unchecked_Local_PASS_HighHandover,True,0.04421,0.045,False,False,10.0,"Each segment < 0.010 PASS, yet handover risk makes journey FAIL"
+Supplemental_Regional_Module,True,0.0228,0.023,True,True,18.0,National core + regional snow module keeps journey PASS
+Mutual_Recog_With_ADS_Handover,True,0.02378,0.024,True,True,14.0,Validated controller handover keeps journey PASS under independence

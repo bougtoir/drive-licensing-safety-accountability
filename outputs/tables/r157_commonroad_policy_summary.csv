@@ -1,0 +1,13 @@
+split,policy_id,n_scenarios,n_physically_unavoidable,n_collisions,n_near_misses,corpus_collision_rate,mean_severity_0_1,median_min_ttc_s,dt_conv_pass_pct
+held_out,CAND_SAFE,12,3,6,0,0.5,0.0792,0.857,100.0
+held_out,REF_CONS,12,3,6,3,0.5,0.1071,0.707,100.0
+held_out,REF_DEGRADED,12,3,12,0,1.0,0.5077,0.0,100.0
+held_out,STYLIZED_VAR,12,3,10,2,0.8333,0.3062,0.0,100.0
+matched_wet_isolated,CAND_SAFE,24,0,0,4,0.0,0.0,2.77,100.0
+matched_wet_isolated,REF_CONS,24,0,0,4,0.0,0.0,2.24,100.0
+matched_wet_isolated,REF_DEGRADED,24,0,24,0,1.0,0.1139,0.0,100.0
+matched_wet_isolated,STYLIZED_VAR,24,0,4,12,0.1667,0.0314,1.2374999999999998,100.0
+primary_corpus,CAND_SAFE,60,5,7,11,0.1167,0.0739,2.76,100.0
+primary_corpus,REF_CONS,60,5,11,7,0.1833,0.0932,2.24,100.0
+primary_corpus,REF_DEGRADED,60,5,54,2,0.9,0.3574,0.0,100.0
+primary_corpus,STYLIZED_VAR,60,5,17,19,0.2833,0.1584,1.19,100.0

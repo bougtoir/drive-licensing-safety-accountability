@@ -1,0 +1,8 @@
+case_id,counterexample_direction,P_dry,P_adverse,R_dry,R_adverse,R_actual_operational,R_Q_standardized,aggregate_training_infimum,tau_independent,operational_safety_gap,training_intensity_t,infra_b_reduction,decision
+DirA_RegionA_Mild_NoExtra,Direction_A_Amenable_Snow,0.9,0.1,2.0,7.0,2.5,3.0,2.05,3.5,0.0,0.0,0.0,PASS
+DirA_RegionB_Snow_Baseline,Direction_A_Amenable_Snow,0.55,0.45,2.0,7.0,4.25,3.0,2.225,3.5,0.75,0.0,0.0,FAIL_EXCEEDS_TAU
+DirA_RegionB_Snow_WithTraining,Direction_A_Amenable_Snow,0.55,0.45,2.0,5.2845,3.478,2.6569,2.225,3.5,0.0,0.8,0.0,PASS
+DirB_RegionC_Irreducible_Baseline,Direction_B_Irreducible_Hazard,0.55,0.45,2.0,7.0,4.25,3.0,3.71,3.5,0.75,0.0,0.0,FAIL_EXCEEDS_TAU
+DirB_RegionC_Irreducible_MaxTrain,Direction_B_Irreducible_Hazard,0.55,0.45,2.0,5.9984,3.7993,2.7997,3.71,3.5,0.2993,3.0,0.0,FAIL_EXCEEDS_TAU
+DirB_RegionC_Irreducible_R3_InfraODD,Direction_B_Irreducible_Hazard,0.55,0.45,2.0,3.9425,2.8741,2.3885,2.54,3.5,0.0,0.8,2.6,PASS
+DirB_RegionD_ZeroEfficacy_k0,Direction_B_Zero_Efficacy,0.55,0.45,2.0,7.0,4.25,3.0,2.225,3.5,0.75,3.0,0.0,FAIL_EXCEEDS_TAU

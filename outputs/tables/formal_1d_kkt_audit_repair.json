@@ -1,0 +1,9 @@
+{
+  "s_star": 2.302288,
+  "s_no_audit": 1.832582,
+  "s_squared_soft_penalty": 2.298135,
+  "s_linear_kink_penalty": 2.30229,
+  "s_hard_floor": 2.302295,
+  "squared_penalty_shortfall": 0.004153,
+  "linear_kink_shortfall": -2e-06
+}

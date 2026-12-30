@@ -1,0 +1,8 @@
+pref_en,cohort,n_schools,total_graduates,total_accidents,pooled_rate_pct,raw_min_pct,raw_max_pct,T_obs,p_mc,p_mc_ci95_lo,p_mc_ci95_hi,n_mc,mu_hat_pct,tau_hat_pct,tau_ci95_lo_pct,tau_ci95_hi_pct,lrt_stat,p_lrt_boundary,profile_method,q_bh_fdr_mc
+Chiba,R6_grad,55,41845,133,0.3178,0.0,2.0,95.3469,0.0018,0.000991,0.00272,10000,0.337,0.1412,0.0431,0.2538,4.966,0.012922,exact_tau_constrained_profile_likelihood,0.00315
+Fukuoka,R4_grad,38,36143,354,0.9794,0.27,2.24,101.1582,0.0001,0.0,0.000369,10000,1.061,0.4061,0.2659,0.609,27.637,0.0,exact_tau_constrained_profile_likelihood,0.00035
+Fukuoka,R5_grad,38,33801,299,0.8846,0.0,2.51,81.5541,0.0002,3e-06,0.000557,10000,0.933,0.3661,0.2117,0.5849,17.201,1.7e-05,exact_tau_constrained_profile_likelihood,0.000467
+Fukuoka,R6_grad,38,33394,275,0.8235,0.0,2.27,89.4413,0.0001,0.0,0.000369,10000,0.883,0.3539,0.2237,0.5488,22.538,1e-06,exact_tau_constrained_profile_likelihood,0.00035
+Osaka,R6_grad_R7_rep,33,52324,177,0.3383,0.14,0.91,31.5306,0.485451,0.47556,0.495249,10000,0.3383,0.0,0.0,0.1033,0.0,1.0,exact_tau_constrained_profile_likelihood,0.673733
+Tokyo,R5_grad_R6_rep,43,74156,144,0.1942,0.0,0.68,35.9643,0.673733,0.664411,0.682888,10000,0.1942,0.0,0.0,0.0552,0.0,1.0,exact_tau_constrained_profile_likelihood,0.673733
+Tokyo,R6_grad_R7_rep,43,69065,151,0.2186,0.0,0.5,37.4702,0.608139,0.598452,0.617685,10000,0.2186,0.0,0.0,0.0793,0.0,1.0,exact_tau_constrained_profile_likelihood,0.673733

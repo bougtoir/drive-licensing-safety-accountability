@@ -1,0 +1,8 @@
+{
+  "https://origin.police.pref.hyogo.lg.jp/traffic/license/acq/kyoushuujo/index.htm": "ERR:FROZEN_UNCACHED_ACQUISITION_ERROR",
+  "https://www.police.pref.miyagi.jp/menkyo/siteikyo/siteikyo.html": "ERR:FROZEN_UNCACHED_ACQUISITION_ERROR",
+  "https://www.pref.aichi.jp/police/menkyo/tetsuzuki/jinkou/shoshin.html": "ERR:HTTPError",
+  "https://www.pref.kagawa.lg.jp/documents/15600/2026_unntenmenkyo_syosinuntensya.pdf": "ERR:HTTPError",
+  "https://www.pref.kagawa.lg.jp/documents/15616/2026_unntenmenkyo_syosinuntensya.pdf": "ERR:FROZEN_UNCACHED_ACQUISITION_ERROR",
+  "https://www.yamagata-shiteikyo.or.jp/kousyu.html": "ERR:URLError"
+}

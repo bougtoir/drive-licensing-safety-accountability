@@ -1,0 +1,5 @@
+case,best_cell,best_cost,runner_up_cell,runner_up_cost,M0_A0_cost,M3_A3_cost,M4_A3_cost
+Adv1_HighAdmin_HighTransition_LowDecay,M0+A0,5.6909,M2+A0,6.1612,5.6909,16.3851,16.9884
+Adv2_DegradedReference_RefQ035,M2+A0,5.4536,M0+A2,5.4836,5.7606,17.5141,11.9257
+Adv3_HighRuralMobility_A1Stress,M0+A2,5.8444,M2+A2,6.0589,9.602,11.2476,8.9724
+Adv4_LowA1Penalty_ExpensiveA3,M2+A0,5.4536,M0+A0,5.7606,5.7606,13.5414,11.4956

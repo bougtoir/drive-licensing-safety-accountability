@@ -1,0 +1,7 @@
+boundary_case,b_irreducible,m_amenable,k_efficacy,tau,t_max,R_t0,R_tmax,operational_safety_gap_t0,counterfactual_train_opportunity_gap,t_min,feasible_training_only,status
+1_Already_Compliant,1.5,1.5,0.6,3.5,3.0,3.0,1.7479,0.0,1.2521,0.0,True,FEASIBLE_NO_EXTRA_TRAINING
+2_Interior_Feasible,2.5,4.5,0.6,4.0,3.0,7.0,3.2438,3.0,3.7562,1.8310204811135165,True,FEASIBLE_TRAINING_ONLY
+3_Cap_Exceeded,2.5,4.5,0.25,3.0,3.0,7.0,4.6256,4.0,2.3744,8.7889,False,INFEASIBLE_TRAINING_CAP_EXCEEDED
+4_Irreducible_Floor_Exceeds_Tau,4.2,2.0,0.8,3.5,3.0,6.2,4.3814,2.7,1.8186,,False,INFEASIBLE_IRREDUCIBLE_FLOOR
+5_Zero_Efficacy_k0,2.0,3.0,0.0,3.5,3.0,5.0,5.0,1.5,0.0,,False,INFEASIBLE_ZERO_EFFICACY
+6_Zero_Amenable_m0,4.0,0.0,0.8,3.5,3.0,4.0,4.0,0.5,0.0,,False,INFEASIBLE_NO_AMENABLE_RISK

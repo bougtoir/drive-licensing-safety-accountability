@@ -1,0 +1,97 @@
+scenario_id,family,clause_source,odd_scope,split,matched_pair_group,v_ego_mps,v_target_mps,a_target_mps2,d0_m,t_intrusion_s,mu_friction
+R157_CUTIN_DRY_001,R157_CutIn,UN R157 Rev.1 Annex 4 App 3 (Cut-In),Highway_Dry_ALKS,primary_corpus,PAIR_CUTIN_16.7_4.0_14.0,16.7,12.7,0.0,14.0,0.8,0.85
+R157_CUTIN_DRY_002,R157_CutIn,UN R157 Rev.1 Annex 4 App 3 (Cut-In),Highway_Dry_ALKS,primary_corpus,PAIR_CUTIN_16.7_4.0_22.0,16.7,12.7,0.0,22.0,0.8,0.85
+R157_CUTIN_DRY_003,R157_CutIn,UN R157 Rev.1 Annex 4 App 3 (Cut-In),Highway_Dry_ALKS,primary_corpus,PAIR_CUTIN_16.7_4.0_32.0,16.7,12.7,0.0,32.0,0.8,0.85
+R157_CUTIN_DRY_004,R157_CutIn,UN R157 Rev.1 Annex 4 App 3 (Cut-In),Highway_Dry_ALKS,primary_corpus,PAIR_CUTIN_16.7_8.0_14.0,16.7,8.7,0.0,14.0,0.8,0.85
+R157_CUTIN_DRY_005,R157_CutIn,UN R157 Rev.1 Annex 4 App 3 (Cut-In),Highway_Dry_ALKS,primary_corpus,PAIR_CUTIN_16.7_8.0_22.0,16.7,8.7,0.0,22.0,0.8,0.85
+R157_CUTIN_DRY_006,R157_CutIn,UN R157 Rev.1 Annex 4 App 3 (Cut-In),Highway_Dry_ALKS,primary_corpus,PAIR_CUTIN_16.7_8.0_32.0,16.7,8.7,0.0,32.0,0.8,0.85
+R157_CUTIN_DRY_007,R157_CutIn,UN R157 Rev.1 Annex 4 App 3 (Cut-In),Highway_Dry_ALKS,primary_corpus,PAIR_CUTIN_22.2_4.0_14.0,22.2,18.2,0.0,14.0,0.8,0.85
+R157_CUTIN_DRY_008,R157_CutIn,UN R157 Rev.1 Annex 4 App 3 (Cut-In),Highway_Dry_ALKS,primary_corpus,PAIR_CUTIN_22.2_4.0_22.0,22.2,18.2,0.0,22.0,0.8,0.85
+R157_CUTIN_DRY_009,R157_CutIn,UN R157 Rev.1 Annex 4 App 3 (Cut-In),Highway_Dry_ALKS,primary_corpus,PAIR_CUTIN_22.2_4.0_32.0,22.2,18.2,0.0,32.0,0.8,0.85
+R157_CUTIN_DRY_010,R157_CutIn,UN R157 Rev.1 Annex 4 App 3 (Cut-In),Highway_Dry_ALKS,primary_corpus,PAIR_CUTIN_22.2_8.0_14.0,22.2,14.2,0.0,14.0,0.8,0.85
+R157_CUTIN_DRY_011,R157_CutIn,UN R157 Rev.1 Annex 4 App 3 (Cut-In),Highway_Dry_ALKS,primary_corpus,PAIR_CUTIN_22.2_8.0_22.0,22.2,14.2,0.0,22.0,0.8,0.85
+R157_CUTIN_DRY_012,R157_CutIn,UN R157 Rev.1 Annex 4 App 3 (Cut-In),Highway_Dry_ALKS,primary_corpus,PAIR_CUTIN_22.2_8.0_32.0,22.2,14.2,0.0,32.0,0.8,0.85
+R157_CUTIN_DRY_013,R157_CutIn,UN R157 Rev.1 Annex 4 App 3 (Cut-In),Highway_Dry_ALKS,primary_corpus,PAIR_CUTIN_27.8_4.0_14.0,27.8,23.8,0.0,14.0,0.8,0.85
+R157_CUTIN_DRY_014,R157_CutIn,UN R157 Rev.1 Annex 4 App 3 (Cut-In),Highway_Dry_ALKS,primary_corpus,PAIR_CUTIN_27.8_4.0_22.0,27.8,23.8,0.0,22.0,0.8,0.85
+R157_CUTIN_DRY_015,R157_CutIn,UN R157 Rev.1 Annex 4 App 3 (Cut-In),Highway_Dry_ALKS,primary_corpus,PAIR_CUTIN_27.8_4.0_32.0,27.8,23.8,0.0,32.0,0.8,0.85
+R157_CUTIN_DRY_016,R157_CutIn,UN R157 Rev.1 Annex 4 App 3 (Cut-In),Highway_Dry_ALKS,primary_corpus,PAIR_CUTIN_27.8_8.0_14.0,27.8,19.8,0.0,14.0,0.8,0.85
+R157_CUTIN_DRY_017,R157_CutIn,UN R157 Rev.1 Annex 4 App 3 (Cut-In),Highway_Dry_ALKS,primary_corpus,PAIR_CUTIN_27.8_8.0_22.0,27.8,19.8,0.0,22.0,0.8,0.85
+R157_CUTIN_DRY_018,R157_CutIn,UN R157 Rev.1 Annex 4 App 3 (Cut-In),Highway_Dry_ALKS,primary_corpus,PAIR_CUTIN_27.8_8.0_32.0,27.8,19.8,0.0,32.0,0.8,0.85
+R157_CUTIN_DRY_019,R157_CutIn,UN R157 Rev.1 Annex 4 App 3 (Cut-In),Highway_Dry_ALKS,primary_corpus,PAIR_CUTIN_33.3_4.0_14.0,33.3,29.299999999999997,0.0,14.0,0.8,0.85
+R157_CUTIN_DRY_020,R157_CutIn,UN R157 Rev.1 Annex 4 App 3 (Cut-In),Highway_Dry_ALKS,primary_corpus,PAIR_CUTIN_33.3_4.0_22.0,33.3,29.299999999999997,0.0,22.0,0.8,0.85
+R157_CUTIN_DRY_021,R157_CutIn,UN R157 Rev.1 Annex 4 App 3 (Cut-In),Highway_Dry_ALKS,primary_corpus,PAIR_CUTIN_33.3_4.0_32.0,33.3,29.299999999999997,0.0,32.0,0.8,0.85
+R157_CUTIN_DRY_022,R157_CutIn,UN R157 Rev.1 Annex 4 App 3 (Cut-In),Highway_Dry_ALKS,primary_corpus,PAIR_CUTIN_33.3_8.0_14.0,33.3,25.299999999999997,0.0,14.0,0.8,0.85
+R157_CUTIN_DRY_023,R157_CutIn,UN R157 Rev.1 Annex 4 App 3 (Cut-In),Highway_Dry_ALKS,primary_corpus,PAIR_CUTIN_33.3_8.0_22.0,33.3,25.299999999999997,0.0,22.0,0.8,0.85
+R157_CUTIN_DRY_024,R157_CutIn,UN R157 Rev.1 Annex 4 App 3 (Cut-In),Highway_Dry_ALKS,primary_corpus,PAIR_CUTIN_33.3_8.0_32.0,33.3,25.299999999999997,0.0,32.0,0.8,0.85
+R157_CUTIN_WET_MATCHED_025,R157_CutIn_MatchedWet,UN R157 Cut-In Matched Friction Isolation (mu=0.45 only),Highway_Wet_Matched,matched_wet_isolated,PAIR_CUTIN_16.7_4.0_14.0,16.7,12.7,0.0,14.0,0.8,0.45
+R157_CUTIN_WET_MATCHED_026,R157_CutIn_MatchedWet,UN R157 Cut-In Matched Friction Isolation (mu=0.45 only),Highway_Wet_Matched,matched_wet_isolated,PAIR_CUTIN_16.7_4.0_22.0,16.7,12.7,0.0,22.0,0.8,0.45
+R157_CUTIN_WET_MATCHED_027,R157_CutIn_MatchedWet,UN R157 Cut-In Matched Friction Isolation (mu=0.45 only),Highway_Wet_Matched,matched_wet_isolated,PAIR_CUTIN_16.7_4.0_32.0,16.7,12.7,0.0,32.0,0.8,0.45
+R157_CUTIN_WET_MATCHED_028,R157_CutIn_MatchedWet,UN R157 Cut-In Matched Friction Isolation (mu=0.45 only),Highway_Wet_Matched,matched_wet_isolated,PAIR_CUTIN_16.7_8.0_14.0,16.7,8.7,0.0,14.0,0.8,0.45
+R157_CUTIN_WET_MATCHED_029,R157_CutIn_MatchedWet,UN R157 Cut-In Matched Friction Isolation (mu=0.45 only),Highway_Wet_Matched,matched_wet_isolated,PAIR_CUTIN_16.7_8.0_22.0,16.7,8.7,0.0,22.0,0.8,0.45
+R157_CUTIN_WET_MATCHED_030,R157_CutIn_MatchedWet,UN R157 Cut-In Matched Friction Isolation (mu=0.45 only),Highway_Wet_Matched,matched_wet_isolated,PAIR_CUTIN_16.7_8.0_32.0,16.7,8.7,0.0,32.0,0.8,0.45
+R157_CUTIN_WET_MATCHED_031,R157_CutIn_MatchedWet,UN R157 Cut-In Matched Friction Isolation (mu=0.45 only),Highway_Wet_Matched,matched_wet_isolated,PAIR_CUTIN_22.2_4.0_14.0,22.2,18.2,0.0,14.0,0.8,0.45
+R157_CUTIN_WET_MATCHED_032,R157_CutIn_MatchedWet,UN R157 Cut-In Matched Friction Isolation (mu=0.45 only),Highway_Wet_Matched,matched_wet_isolated,PAIR_CUTIN_22.2_4.0_22.0,22.2,18.2,0.0,22.0,0.8,0.45
+R157_CUTIN_WET_MATCHED_033,R157_CutIn_MatchedWet,UN R157 Cut-In Matched Friction Isolation (mu=0.45 only),Highway_Wet_Matched,matched_wet_isolated,PAIR_CUTIN_22.2_4.0_32.0,22.2,18.2,0.0,32.0,0.8,0.45
+R157_CUTIN_WET_MATCHED_034,R157_CutIn_MatchedWet,UN R157 Cut-In Matched Friction Isolation (mu=0.45 only),Highway_Wet_Matched,matched_wet_isolated,PAIR_CUTIN_22.2_8.0_14.0,22.2,14.2,0.0,14.0,0.8,0.45
+R157_CUTIN_WET_MATCHED_035,R157_CutIn_MatchedWet,UN R157 Cut-In Matched Friction Isolation (mu=0.45 only),Highway_Wet_Matched,matched_wet_isolated,PAIR_CUTIN_22.2_8.0_22.0,22.2,14.2,0.0,22.0,0.8,0.45
+R157_CUTIN_WET_MATCHED_036,R157_CutIn_MatchedWet,UN R157 Cut-In Matched Friction Isolation (mu=0.45 only),Highway_Wet_Matched,matched_wet_isolated,PAIR_CUTIN_22.2_8.0_32.0,22.2,14.2,0.0,32.0,0.8,0.45
+R157_CUTIN_WET_MATCHED_037,R157_CutIn_MatchedWet,UN R157 Cut-In Matched Friction Isolation (mu=0.45 only),Highway_Wet_Matched,matched_wet_isolated,PAIR_CUTIN_27.8_4.0_14.0,27.8,23.8,0.0,14.0,0.8,0.45
+R157_CUTIN_WET_MATCHED_038,R157_CutIn_MatchedWet,UN R157 Cut-In Matched Friction Isolation (mu=0.45 only),Highway_Wet_Matched,matched_wet_isolated,PAIR_CUTIN_27.8_4.0_22.0,27.8,23.8,0.0,22.0,0.8,0.45
+R157_CUTIN_WET_MATCHED_039,R157_CutIn_MatchedWet,UN R157 Cut-In Matched Friction Isolation (mu=0.45 only),Highway_Wet_Matched,matched_wet_isolated,PAIR_CUTIN_27.8_4.0_32.0,27.8,23.8,0.0,32.0,0.8,0.45
+R157_CUTIN_WET_MATCHED_040,R157_CutIn_MatchedWet,UN R157 Cut-In Matched Friction Isolation (mu=0.45 only),Highway_Wet_Matched,matched_wet_isolated,PAIR_CUTIN_27.8_8.0_14.0,27.8,19.8,0.0,14.0,0.8,0.45
+R157_CUTIN_WET_MATCHED_041,R157_CutIn_MatchedWet,UN R157 Cut-In Matched Friction Isolation (mu=0.45 only),Highway_Wet_Matched,matched_wet_isolated,PAIR_CUTIN_27.8_8.0_22.0,27.8,19.8,0.0,22.0,0.8,0.45
+R157_CUTIN_WET_MATCHED_042,R157_CutIn_MatchedWet,UN R157 Cut-In Matched Friction Isolation (mu=0.45 only),Highway_Wet_Matched,matched_wet_isolated,PAIR_CUTIN_27.8_8.0_32.0,27.8,19.8,0.0,32.0,0.8,0.45
+R157_CUTIN_WET_MATCHED_043,R157_CutIn_MatchedWet,UN R157 Cut-In Matched Friction Isolation (mu=0.45 only),Highway_Wet_Matched,matched_wet_isolated,PAIR_CUTIN_33.3_4.0_14.0,33.3,29.299999999999997,0.0,14.0,0.8,0.45
+R157_CUTIN_WET_MATCHED_044,R157_CutIn_MatchedWet,UN R157 Cut-In Matched Friction Isolation (mu=0.45 only),Highway_Wet_Matched,matched_wet_isolated,PAIR_CUTIN_33.3_4.0_22.0,33.3,29.299999999999997,0.0,22.0,0.8,0.45
+R157_CUTIN_WET_MATCHED_045,R157_CutIn_MatchedWet,UN R157 Cut-In Matched Friction Isolation (mu=0.45 only),Highway_Wet_Matched,matched_wet_isolated,PAIR_CUTIN_33.3_4.0_32.0,33.3,29.299999999999997,0.0,32.0,0.8,0.45
+R157_CUTIN_WET_MATCHED_046,R157_CutIn_MatchedWet,UN R157 Cut-In Matched Friction Isolation (mu=0.45 only),Highway_Wet_Matched,matched_wet_isolated,PAIR_CUTIN_33.3_8.0_14.0,33.3,25.299999999999997,0.0,14.0,0.8,0.45
+R157_CUTIN_WET_MATCHED_047,R157_CutIn_MatchedWet,UN R157 Cut-In Matched Friction Isolation (mu=0.45 only),Highway_Wet_Matched,matched_wet_isolated,PAIR_CUTIN_33.3_8.0_22.0,33.3,25.299999999999997,0.0,22.0,0.8,0.45
+R157_CUTIN_WET_MATCHED_048,R157_CutIn_MatchedWet,UN R157 Cut-In Matched Friction Isolation (mu=0.45 only),Highway_Wet_Matched,matched_wet_isolated,PAIR_CUTIN_33.3_8.0_32.0,33.3,25.299999999999997,0.0,32.0,0.8,0.45
+R157_CUTOUT_049,R157_CutOut,UN R157 Rev.1 Annex 4 App 3 (Cut-Out),Highway_Dry_ALKS,primary_corpus,,16.7,0.0,0.0,30.0,0.5,0.85
+R157_CUTOUT_050,R157_CutOut,UN R157 Rev.1 Annex 4 App 3 (Cut-Out),Highway_Dry_ALKS,primary_corpus,,16.7,0.0,0.0,48.0,0.5,0.85
+R157_CUTOUT_051,R157_CutOut,UN R157 Rev.1 Annex 4 App 3 (Cut-Out),Highway_Dry_ALKS,primary_corpus,,16.7,5.5,0.0,30.0,0.5,0.85
+R157_CUTOUT_052,R157_CutOut,UN R157 Rev.1 Annex 4 App 3 (Cut-Out),Highway_Dry_ALKS,primary_corpus,,16.7,5.5,0.0,48.0,0.5,0.85
+R157_CUTOUT_053,R157_CutOut,UN R157 Rev.1 Annex 4 App 3 (Cut-Out),Highway_Dry_ALKS,primary_corpus,,22.2,0.0,0.0,30.0,0.5,0.85
+R157_CUTOUT_054,R157_CutOut,UN R157 Rev.1 Annex 4 App 3 (Cut-Out),Highway_Dry_ALKS,primary_corpus,,22.2,0.0,0.0,48.0,0.5,0.85
+R157_CUTOUT_055,R157_CutOut,UN R157 Rev.1 Annex 4 App 3 (Cut-Out),Highway_Dry_ALKS,primary_corpus,,22.2,5.5,0.0,30.0,0.5,0.85
+R157_CUTOUT_056,R157_CutOut,UN R157 Rev.1 Annex 4 App 3 (Cut-Out),Highway_Dry_ALKS,primary_corpus,,22.2,5.5,0.0,48.0,0.5,0.85
+R157_CUTOUT_057,R157_CutOut,UN R157 Rev.1 Annex 4 App 3 (Cut-Out),Highway_Dry_ALKS,primary_corpus,,27.8,0.0,0.0,30.0,0.5,0.85
+R157_CUTOUT_058,R157_CutOut,UN R157 Rev.1 Annex 4 App 3 (Cut-Out),Highway_Dry_ALKS,primary_corpus,,27.8,0.0,0.0,48.0,0.5,0.85
+R157_CUTOUT_059,R157_CutOut,UN R157 Rev.1 Annex 4 App 3 (Cut-Out),Highway_Dry_ALKS,primary_corpus,,27.8,5.5,0.0,30.0,0.5,0.85
+R157_CUTOUT_060,R157_CutOut,UN R157 Rev.1 Annex 4 App 3 (Cut-Out),Highway_Dry_ALKS,primary_corpus,,27.8,5.5,0.0,48.0,0.5,0.85
+R157_LEADBRAKE_061,R157_LeadBrake,UN R157 Rev.1 Annex 4 App 3 (Decelerating Lead),Highway_Dry_ALKS,primary_corpus,,16.7,16.7,-4.0,26.72,0.0,0.85
+R157_LEADBRAKE_062,R157_LeadBrake,UN R157 Rev.1 Annex 4 App 3 (Decelerating Lead),Highway_Dry_ALKS,primary_corpus,,16.7,16.7,-6.0,26.72,0.0,0.85
+R157_LEADBRAKE_063,R157_LeadBrake,UN R157 Rev.1 Annex 4 App 3 (Decelerating Lead),Highway_Dry_ALKS,primary_corpus,,16.7,16.7,-8.0,26.72,0.0,0.85
+R157_LEADBRAKE_064,R157_LeadBrake,UN R157 Rev.1 Annex 4 App 3 (Decelerating Lead),Highway_Dry_ALKS,primary_corpus,,22.2,22.2,-4.0,35.52,0.0,0.85
+R157_LEADBRAKE_065,R157_LeadBrake,UN R157 Rev.1 Annex 4 App 3 (Decelerating Lead),Highway_Dry_ALKS,primary_corpus,,22.2,22.2,-6.0,35.52,0.0,0.85
+R157_LEADBRAKE_066,R157_LeadBrake,UN R157 Rev.1 Annex 4 App 3 (Decelerating Lead),Highway_Dry_ALKS,primary_corpus,,22.2,22.2,-8.0,35.52,0.0,0.85
+R157_LEADBRAKE_067,R157_LeadBrake,UN R157 Rev.1 Annex 4 App 3 (Decelerating Lead),Highway_Dry_ALKS,primary_corpus,,27.8,27.8,-4.0,44.480000000000004,0.0,0.85
+R157_LEADBRAKE_068,R157_LeadBrake,UN R157 Rev.1 Annex 4 App 3 (Decelerating Lead),Highway_Dry_ALKS,primary_corpus,,27.8,27.8,-6.0,44.480000000000004,0.0,0.85
+R157_LEADBRAKE_069,R157_LeadBrake,UN R157 Rev.1 Annex 4 App 3 (Decelerating Lead),Highway_Dry_ALKS,primary_corpus,,27.8,27.8,-8.0,44.480000000000004,0.0,0.85
+R157_LEADBRAKE_070,R157_LeadBrake,UN R157 Rev.1 Annex 4 App 3 (Decelerating Lead),Highway_Dry_ALKS,primary_corpus,,33.3,33.3,-4.0,53.28,0.0,0.85
+R157_LEADBRAKE_071,R157_LeadBrake,UN R157 Rev.1 Annex 4 App 3 (Decelerating Lead),Highway_Dry_ALKS,primary_corpus,,33.3,33.3,-6.0,53.28,0.0,0.85
+R157_LEADBRAKE_072,R157_LeadBrake,UN R157 Rev.1 Annex 4 App 3 (Decelerating Lead),Highway_Dry_ALKS,primary_corpus,,33.3,33.3,-8.0,53.28,0.0,0.85
+EXT_URBAN_PED_073,EXT_Urban_PedCross,Custom Non-ALKS Extension (outside UN R157 scope),Urban_Dry_NonALKS,primary_corpus,,8.3,0.0,0.0,14.0,0.6,0.8
+EXT_URBAN_PED_074,EXT_Urban_PedCross,Custom Non-ALKS Extension (outside UN R157 scope),Urban_Dry_NonALKS,primary_corpus,,8.3,0.0,0.0,20.0,0.6,0.8
+EXT_URBAN_PED_075,EXT_Urban_PedCross,Custom Non-ALKS Extension (outside UN R157 scope),Urban_Dry_NonALKS,primary_corpus,,8.3,0.0,0.0,28.0,0.6,0.8
+EXT_URBAN_PED_076,EXT_Urban_PedCross,Custom Non-ALKS Extension (outside UN R157 scope),Urban_Dry_NonALKS,primary_corpus,,8.3,0.0,0.0,36.0,0.6,0.8
+EXT_URBAN_PED_077,EXT_Urban_PedCross,Custom Non-ALKS Extension (outside UN R157 scope),Urban_Dry_NonALKS,primary_corpus,,11.1,0.0,0.0,14.0,0.6,0.8
+EXT_URBAN_PED_078,EXT_Urban_PedCross,Custom Non-ALKS Extension (outside UN R157 scope),Urban_Dry_NonALKS,primary_corpus,,11.1,0.0,0.0,20.0,0.6,0.8
+EXT_URBAN_PED_079,EXT_Urban_PedCross,Custom Non-ALKS Extension (outside UN R157 scope),Urban_Dry_NonALKS,primary_corpus,,11.1,0.0,0.0,28.0,0.6,0.8
+EXT_URBAN_PED_080,EXT_Urban_PedCross,Custom Non-ALKS Extension (outside UN R157 scope),Urban_Dry_NonALKS,primary_corpus,,11.1,0.0,0.0,36.0,0.6,0.8
+EXT_URBAN_PED_081,EXT_Urban_PedCross,Custom Non-ALKS Extension (outside UN R157 scope),Urban_Dry_NonALKS,primary_corpus,,13.9,0.0,0.0,14.0,0.6,0.8
+EXT_URBAN_PED_082,EXT_Urban_PedCross,Custom Non-ALKS Extension (outside UN R157 scope),Urban_Dry_NonALKS,primary_corpus,,13.9,0.0,0.0,20.0,0.6,0.8
+EXT_URBAN_PED_083,EXT_Urban_PedCross,Custom Non-ALKS Extension (outside UN R157 scope),Urban_Dry_NonALKS,primary_corpus,,13.9,0.0,0.0,28.0,0.6,0.8
+EXT_URBAN_PED_084,EXT_Urban_PedCross,Custom Non-ALKS Extension (outside UN R157 scope),Urban_Dry_NonALKS,primary_corpus,,13.9,0.0,0.0,36.0,0.6,0.8
+HELDOUT_WET_CUTIN_085,HELD_OUT_WetCutIn,Pre-Registered Held-Out Compound Shift (high dv + braking lead + mu=0.45),Highway_Wet_CompoundShift,held_out,,22.2,16.2,-1.5,16.0,0.7,0.45
+HELDOUT_WET_CUTIN_086,HELD_OUT_WetCutIn,Pre-Registered Held-Out Compound Shift (high dv + braking lead + mu=0.45),Highway_Wet_CompoundShift,held_out,,22.2,16.2,-1.5,24.0,0.7,0.45
+HELDOUT_WET_CUTIN_087,HELD_OUT_WetCutIn,Pre-Registered Held-Out Compound Shift (high dv + braking lead + mu=0.45),Highway_Wet_CompoundShift,held_out,,22.2,12.2,-1.5,16.0,0.7,0.45
+HELDOUT_WET_CUTIN_088,HELD_OUT_WetCutIn,Pre-Registered Held-Out Compound Shift (high dv + braking lead + mu=0.45),Highway_Wet_CompoundShift,held_out,,22.2,12.2,-1.5,24.0,0.7,0.45
+HELDOUT_WET_CUTIN_089,HELD_OUT_WetCutIn,Pre-Registered Held-Out Compound Shift (high dv + braking lead + mu=0.45),Highway_Wet_CompoundShift,held_out,,27.8,21.8,-1.5,16.0,0.7,0.45
+HELDOUT_WET_CUTIN_090,HELD_OUT_WetCutIn,Pre-Registered Held-Out Compound Shift (high dv + braking lead + mu=0.45),Highway_Wet_CompoundShift,held_out,,27.8,21.8,-1.5,24.0,0.7,0.45
+HELDOUT_WET_CUTIN_091,HELD_OUT_WetCutIn,Pre-Registered Held-Out Compound Shift (high dv + braking lead + mu=0.45),Highway_Wet_CompoundShift,held_out,,27.8,17.8,-1.5,16.0,0.7,0.45
+HELDOUT_WET_CUTIN_092,HELD_OUT_WetCutIn,Pre-Registered Held-Out Compound Shift (high dv + braking lead + mu=0.45),Highway_Wet_CompoundShift,held_out,,27.8,17.8,-1.5,24.0,0.7,0.45
+HELDOUT_WET_CUTIN_093,HELD_OUT_WetCutIn,Pre-Registered Held-Out Compound Shift (high dv + braking lead + mu=0.45),Highway_Wet_CompoundShift,held_out,,33.3,27.299999999999997,-1.5,16.0,0.7,0.45
+HELDOUT_WET_CUTIN_094,HELD_OUT_WetCutIn,Pre-Registered Held-Out Compound Shift (high dv + braking lead + mu=0.45),Highway_Wet_CompoundShift,held_out,,33.3,27.299999999999997,-1.5,24.0,0.7,0.45
+HELDOUT_WET_CUTIN_095,HELD_OUT_WetCutIn,Pre-Registered Held-Out Compound Shift (high dv + braking lead + mu=0.45),Highway_Wet_CompoundShift,held_out,,33.3,23.299999999999997,-1.5,16.0,0.7,0.45
+HELDOUT_WET_CUTIN_096,HELD_OUT_WetCutIn,Pre-Registered Held-Out Compound Shift (high dv + braking lead + mu=0.45),Highway_Wet_CompoundShift,held_out,,33.3,23.299999999999997,-1.5,24.0,0.7,0.45

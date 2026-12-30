@@ -1,0 +1,58 @@
+# DRIVE Gate 2.3 — Environment & Dependency Lock Specification
+- Generated UTC: 2026-12-30T14:15:00Z
+- OS / Platform: Linux-6.8.0-1060-aws-x86_64-with-glibc2.35
+- Python: 3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]
+- LibreOffice (private DOCX -> PDF only): LibreOffice 7.3.7.2 30(Build:2)
+- pdftoppm (private PDF -> PNG visual QC only): pdftoppm version 22.02.0
+- Global Deterministic Seed: 20261230 (config/gate1_config.yaml)
+- Floating-Point Policy: IEEE-754 float64 throughout; no round-before-decision in Pareto/winner/overlay selection; tie relative tolerance 1e-9.
+
+## Dependency Installation (`requirements.lock.txt`)
+```bash
+pip install -r requirements.lock.txt
+```
+Pinned Python packages verified in clean-environment replay:
+```
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.3.3
+matplotlib==3.10.9
+lxml==6.2.1
+python-docx==1.2.0
+PyYAML==5.4.1
+pytest==9.2.0
+pypdf==7.4.2
+beautifulsoup4==4.15.0
+openpyxl==3.1.5
+Pillow==12.3.0
+```
+
+## Two Reproduction Workflows (Explicitly Distinguished)
+
+### 1. Public No-Raw Derived-Data Replay (`reproduce_derived.sh` — Offline, Default Public Path)
+```bash
+pip install -r requirements.lock.txt
+bash reproduce_derived.sh
+```
+- Requires **zero** raw third-party files under `data/raw/` and **zero** network access.
+- Verifies all **16** immutable precomputed empirical aggregate inputs in `data/derived_empirical_inputs/` against `config/derived_inputs_manifest.csv` (exact byte size & SHA-256), then computationally regenerates all formal models, 5×4 structural policy engine, constrained Sobol-4096 summaries, baseline yearwise peak-risk checks, Proposition 5 regional adaptation maps, Figures 1–5 (PDF/SVG/PNG), and `outputs/derived_parity_digest.md` (key numeric values + SHA-256 hashes of regenerated downstream outputs).
+- Runs `pytest tests/test_gate1_all.py -v` with explicit named deselection **only** for the 2 private-manuscript-DOCX tests (19/19 numerical, formal, policy, Sobol, frozen-guard, and mocked reacquisition tests execute with zero silent skips).
+- Does **not** build private author-review DOCX/PDF files (those remain private to the author package).
+
+### 2. Private Full Raw-Backed Frozen Replay (`reproduce_all.sh` — Private Repository Only)
+```bash
+pip install -r requirements.lock.txt
+DRIVE_MODE=frozen bash reproduce_all.sh
+```
+- Requires local third-party raw originals under `data/raw/` (excluded from public distribution to respect third-party redistribution terms: Japan Public Data License 1.0 / BSD-3-Clause; no relicensing of third-party data).
+- Stage 0 (`src/frozen_repro_guard.py`) fail-closed verifies all **108** active `analysis_required` raw files against immutable `config/frozen_raw_manifest.csv` before any numerical output is modified; all live network calls are blocked (`FrozenNetworkBlockedError`) and historically observed prefectural TLS errors (6 URLs) are preserved via `config/pref47_frozen_status.json`.
+- Stages 1–12 regenerate empirical aggregates, downstream models, figures, deliverables, private author-review DOCX/PDF manuscripts, and run all `pytest` tests.
+
+### 3. Explicit Acquisition-Only Reacquisition (`DRIVE_MODE=reacquire`)
+```bash
+DRIVE_MODE=reacquire python3 src/gate1_npa_2019_2025.py
+DRIVE_MODE=reacquire python3 src/gate1_47pref_audit.py
+DRIVE_MODE=reacquire python3 src/gate1_r157_commonroad_benchmark.py
+```
+- All three acquisition entrypoints (and `DRIVE_MODE=reacquire bash reproduce_all.sh`) are **acquisition-only**: they verify fetched bytes against immutable `config/frozen_raw_manifest.csv` via `reacquire_and_verify()` before any write, install missing exact-match files atomically (`os.replace`), isolate drifted/unregistered bytes under `data/raw/reacquired_snapshots/` with logging to `outputs/logs/reacquire_drift_report.csv`, and **never** overwrite frozen baselines or modify locked `outputs/tables/*`.
+- Numerical replay requires validated `DRIVE_MODE=frozen`. Invalid `DRIVE_MODE` values fail closed with `ValueError`.

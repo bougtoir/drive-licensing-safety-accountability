@@ -1,0 +1,12 @@
+{
+  "source_file": "outputs/tables/policy_sobol4096_full_draws.csv.gz",
+  "rows_verified": 81920,
+  "n_draws": 4096,
+  "n_cells": 20,
+  "cartesian_product_verified": true,
+  "seed": 20261230,
+  "horizon_years": 10,
+  "tie_rel_tol": 1e-09,
+  "near_tie_rel_tol": 0.01,
+  "note": "Design-space shares over 14D scrambled Sobol box; NOT empirical real-world probabilities."
+}

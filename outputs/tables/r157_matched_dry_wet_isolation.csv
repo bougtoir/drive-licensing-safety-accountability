@@ -1,0 +1,9 @@
+family,policy_id,n_scenarios,n_unavoidable,n_collisions,collision_rate
+R157_CutIn,CAND_SAFE,24,0,0,0.0
+R157_CutIn,REF_CONS,24,0,0,0.0
+R157_CutIn,REF_DEGRADED,24,0,24,1.0
+R157_CutIn,STYLIZED_VAR,24,0,3,0.125
+R157_CutIn_MatchedWet,CAND_SAFE,24,0,0,0.0
+R157_CutIn_MatchedWet,REF_CONS,24,0,0,0.0
+R157_CutIn_MatchedWet,REF_DEGRADED,24,0,24,1.0
+R157_CutIn_MatchedWet,STYLIZED_VAR,24,0,4,0.1667

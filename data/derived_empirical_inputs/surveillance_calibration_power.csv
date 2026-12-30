@@ -1,0 +1,7 @@
+true_tau_pct,n_schools,total_n,baseline_rate_pct,n_reps,rejection_rate_alpha05,mc_ci95_lo,mc_ci95_hi,metric_type
+0.0,43,69065,0.219,500,0.036,0.0215,0.0563,Type-I error (null calibration)
+0.05,43,69065,0.219,500,0.17,0.1381,0.2059,Power
+0.1,43,69065,0.219,500,0.676,0.633,0.7169,Power
+0.15,43,69065,0.219,500,0.972,0.9535,0.9846,Power
+0.2,43,69065,0.219,500,0.998,0.9889,0.9999,Power
+0.3,43,69065,0.219,500,1.0,0.9926,1.0,Power
